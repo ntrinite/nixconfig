@@ -10,5 +10,6 @@
     ./flameshot.nix
     ./pokefetch
     ./gimp.nix
+    ./element.nix
   ];
 }

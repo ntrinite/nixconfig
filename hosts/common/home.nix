@@ -24,6 +24,7 @@ in
     direnv.enable = true;
     vim.enable = true;
     pokefetch.enable = true;
+    element.enable = true;
   };
 
   home = {
